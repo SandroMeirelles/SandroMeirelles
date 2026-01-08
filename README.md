@@ -1,7 +1,7 @@
-<h1 align="center">Olá 👋, Eu sou Sandro</h1>
+<h1 align="center">Olá 👋, Sou Sandro</h1>
 <h3 align="center">"Transformando Dados em Insights Valiosos"</h3>
 
-- Atualmente estou trabalhando com Ciência de Dados [Nome_do_Projeto](Link_Projeto)
+- Atualmente estou trabalhando com Data Science [Nome_do_Projeto](Link_Projeto)
 
 - 🌱 Atualmente estou aprendendo: **Machine Learning e APIs**
 
@@ -27,11 +27,6 @@
 
 <h3 align="left">Idiomas e Ferramentas:</h3>
 <p align="left"> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sanddromeirelles&" alt="sanddromeirelles" /></p>
-
-
-
 
 
 <!--
