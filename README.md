@@ -1,4 +1,4 @@
-<div style="display: flex; justify-content: flex-start;">
+<div style="display: flex; align-items: center;">
   <img width="250" height="300" alt="Image" src="https://github.com/user-attachments/assets/77975645-13d8-4826-86e3-b94d77587eae" />
   <div>
    <h1 align="center">Olá 👋, Sou Sandro</h1>
