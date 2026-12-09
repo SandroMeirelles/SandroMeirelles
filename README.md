@@ -4,7 +4,7 @@
   <h3>Administrador | Gestão de Ativos & Processos | Ciência de Dados & IA Aplicada | Dev Next.js & React Native</h3>
 </div>
 
-Atuo na interseção entre negócios e tecnologia, arquitetando aplicativos web e mobile, modelos de Machine Learning, agentes personalizados de IA e fluxos automatizados voltados à gestão de serviços, manutenção e ativos na **GlobeData**.
+Atuo na interseção entre negócios e tecnologia, arquitetando aplicativos web e mobile, modelos de Machine Learning, agentes personalizados de IA e fluxos automatizados voltados à gestão de serviços, manutenção e ativos na **GlobeData**. 
 
 ---
 
