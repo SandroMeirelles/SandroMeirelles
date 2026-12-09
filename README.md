@@ -1,50 +1,38 @@
-<div style="display: flex; align-items: center;">
-  <img width="180" height="150" alt="Image" src="https://github.com/user-attachments/assets/77975645-13d8-4826-86e3-b94d77587eae" />
-  <div>
-   <h1 align="center">Olá 👋, Sou Sandro Meirelles!</h1>
-<h3 align="center">"Transformando Dados em Insights Valiosos"</h3>
+<div align="center">
+  <img width="160" alt="Sandro Meirelles" src="https://github.com/user-attachments/assets/77975645-13d8-4826-86e3-b94d77587eae" />
+  <h1>👋 Olá! Sou o Sandro Meirelles</h1>
+  <h3>Administrador | Gestão de Ativos & Processos | Ciência de Dados & IA Aplicada | Dev Next.js & React Native</h3>
+</div>
 
-- Atualmente estou trabalhando com Data Science [Nome_do_Projeto](Link_Projeto)
+Atuo na interseção entre negócios e tecnologia, arquitetando aplicativos web e mobile, modelos de Machine Learning, agentes personalizados de IA e fluxos automatizados voltados à gestão de serviços, manutenção e ativos na **GlobeData**.
 
-- 🌱 Atualmente estou aprendendo: **Machine Learning e APIs**
+---
 
-- Também compartilho conteúdos: [Nome_do_Canal_Rede](Link_Canal_Rede)
+### 🚀 Tecnologias & Ferramentas
 
-- 👨‍💻 Link dos meus Projetos: [link_dos_projetos](link_dos_projetos)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-- 📝 Eu escrevo artigos através de: [link_dos_artigos](link_dos_artigos)
+---
 
-- 💬 Me pergunte sobre: ​​**Jupyter Notebook, Python, Power BI.**
+### 💼 Projetos em Destaque & Soluções (GlobeData)
 
-- 📫 Entre em contato via email: **sandro.meirelles@hotmail.com**
+* 📱 **App Gestão de O.S. (`React Native / Expo / Supabase`):** Controle móvel de ordens de serviço com leitura de QR Code, sincronização e persistência automática de formulário.
+* 🖥️ **Plataforma Web & Painel Interno (`Next.js / PostgreSQL / RLS`):** Sistema multitenant de gestão de ativos, cronogramas de manutenção (PMOC), faturamento e permissões.
+* 📊 **IA Aplicada & Ciência de Dados:** Modelos preditivos em Python, agentes autônomos de IA (ecossistema Gemini) e dashboards gerenciais em Power BI e Streamlit.
 
-- 📄 Perfil Profissional: [link_linkedin](link_linkedin)
+---
 
-<h3 align="left">Conecte-se comigo:</h3>
-<p align="left">
-<a href="https://twitter.com/link_twitte" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="link_twitte" height="30" width="40" /></a>
-<a href="https://kaggle.com/smeirelles" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="smeirelles" height="30"
-<a href="https://fb.com/link_facebook" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="link_facebook" height="30" width="40" /></a> <a href="https://www.youtube.com/c/link_youtbe" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="link_youtbe" height="30" width="40" /></a>
-</p>
+### 📫 Contato & Redes
 
-<h3 align="left">Idiomas e Ferramentas:</h3>
-<p align="left"> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
-
-
-<!--
-## Hi there 👋
-
-**SandroMeirelles/SandroMeirelles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Website](https://img.shields.io/badge/GlobeData-www.globedata.com.br-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.globedata.com.br)
+[![Kaggle](https://img.shields.io/badge/Kaggle-smeirelles-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/smeirelles)
+[![Email](https://img.shields.io/badge/Email-sandro.meirelles%40hotmail.com-D14836?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:sandro.meirelles@hotmail.com)
